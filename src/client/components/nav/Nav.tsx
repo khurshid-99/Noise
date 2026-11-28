@@ -460,22 +460,20 @@ const Nav = () => {
           </div>
 
           {megaMenuActiveData &&
-            megaMenuActiveData.categories.cards.map(
-              ({ image }, index) => (
-                <div
-                  key={index}
-                  className="w-262p aspect-square rounded-16p overflow-hidden bg-[pink]"
-                >
-                  <Link href={""}>
-                    <Image
-                      src={image}
-                      alt=""
-                      className="w-full aspect-square object-cover object-center "
-                    />
-                  </Link>
-                </div>
-              ),
-            )}
+            megaMenuActiveData.categories.cards.map(({ image }, index) => (
+              <div
+                key={index}
+                className="w-262p aspect-square rounded-16p overflow-hidden bg-[pink]"
+              >
+                <Link href={""}>
+                  <Image
+                    src={image}
+                    alt=""
+                    className="w-full aspect-square object-cover object-center "
+                  />
+                </Link>
+              </div>
+            ))}
         </div>
 
         {/*  */}

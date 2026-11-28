@@ -31,7 +31,18 @@ import RepBanner4 from "@/assets/rep/Rep_Banner4.jpg";
 import RepBanner5 from "@/assets/rep/Rep_Banner5.jpg";
 import RepBanner6 from "@/assets/rep/Rep_Banner6.jpg";
 
+import RepDisProImg1 from "@/assets/rep/rep_display_product_img1.png";
+import RepDisProImg2 from "@/assets/rep/rep_display_product_img2.jpg";
+import RepDisProImg3 from "@/assets/rep/rep_display_product_img3.jpg";
+import RepDisProImg4 from "@/assets/rep/rep_display_product_img4.jpg";
+import RepDisProImg5 from "@/assets/rep/rep_display_product_img5.jpg";
+
 export {
+  RepDisProImg1,
+  RepDisProImg2,
+  RepDisProImg3,
+  RepDisProImg4,
+  RepDisProImg5,
   RepBanner1,
   RepBanner2,
   RepBanner3,

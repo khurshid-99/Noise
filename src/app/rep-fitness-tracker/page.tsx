@@ -24,6 +24,11 @@ import {
   RepBanner5,
   RepBanner6,
   RepCategory1,
+  RepDisProImg1,
+  RepDisProImg2,
+  RepDisProImg3,
+  RepDisProImg4,
+  RepDisProImg5,
   RepVideoTheme1,
   RepVideoTheme2,
   RepVideoTheme3,
@@ -32,6 +37,17 @@ import {
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
+// Import Swiper React components
+import { Swiper, SwiperSlide } from "swiper/react";
+import type { Swiper as SwiperType } from "swiper";
+// Import Swiper styles
+import "swiper/css";
+import "swiper/css/free-mode";
+import "swiper/css/navigation";
+import "swiper/css/thumbs";
+
+// import required modules
+import { Autoplay, FreeMode, Navigation, Thumbs } from "swiper/modules";
 
 const CloserLookData = [
   {
@@ -57,13 +73,10 @@ const CloserLookData = [
 ];
 
 export default function Rep() {
-  const [isActiveDescription, setIsActiveDescription] = useState<number | null>(
-    null,
-  );
-
   const [playingIndex, setPlayingIndex] = useState<number | null>(null);
   const [specifications, setSpecifications] = useState<number | null>(null);
   const [show, setShow] = useState(false);
+  const [thumbsSwiper, setThumbsSwiper] = useState<SwiperType | null>(null);
 
   const { activeKey, toggle, isOpen } = useAccordion();
 
@@ -79,9 +92,91 @@ export default function Rep() {
 
   return (
     <main>
-      <section className="w-full grid grid-cols-[repeat(auto-fit,minmax(820px,1090px))] grid-flow-col relative ">
-        <div className="sticky top-0 h-screen bg-[red]">
-          <h1>hay</h1>
+      <section className="w-full grid grid-cols-[1090px_820px] grid-flow-col relative ">
+        <div className="sticky top-0 w-1090p h-screen bg-white">
+          <div className="flex items-center justify-between py-100p pl-50p pr-162p">
+            {/* thumbnails */}
+            <div className="w-64p h-650p">
+              <Swiper
+                onSwiper={setThumbsSwiper}
+                direction="vertical"
+                spaceBetween={10}
+                slidesPerView="auto"
+                freeMode
+                watchSlidesProgress
+                modules={[FreeMode, Navigation, Thumbs]}
+                className="mySwiper h-full"
+              >
+                {[
+                  RepDisProImg1,
+                  RepDisProImg2,
+                  RepDisProImg3,
+                  RepDisProImg4,
+                  RepDisProImg5,
+                ].map((img, i) => (
+                  <SwiperSlide
+                    key={i}
+                    className="group h-auto! w-fit! cursor-pointer"
+                  >
+                    <div
+                      className="p-4p border-2 border-transparent rounded-8p opacity-60 transition
+                          group-[.swiper-slide-thumb-active]:border-black
+                          group-[.swiper-slide-thumb-active]:opacity-100"
+                    >
+                      <Image
+                        src={img}
+                        alt=""
+                        className="w-50p aspect-square rounded-6p"
+                      />
+                    </div>
+                  </SwiperSlide>
+                ))}
+              </Swiper>
+            </div>
+
+            {/* main image */}
+            <div className="aspect-square w-650p  ">
+              <Swiper
+                style={
+                  {
+                    "--swiper-navigation-color": "#fff",
+                    "--swiper-pagination-color": "#fff",
+                  } as React.CSSProperties
+                }
+                spaceBetween={20}
+                slidesPerView={1}
+                loop
+                speed={2000}
+                autoplay={{ delay: 3000, disableOnInteraction: false }}
+                thumbs={{
+                  swiper:
+                    thumbsSwiper && !thumbsSwiper.destroyed
+                      ? thumbsSwiper
+                      : null,
+                }}
+                modules={[FreeMode, Navigation, Thumbs, Autoplay]}
+                className="mySwiper2"
+              >
+                {[
+                  RepDisProImg1,
+                  RepDisProImg2,
+                  RepDisProImg3,
+                  RepDisProImg4,
+                  RepDisProImg5,
+                ].map((img, i) => (
+                  <SwiperSlide key={i}>
+                    <div className="w-650p aspect-square">
+                      <Image
+                        src={img}
+                        alt=""
+                        className="w-full object-cover object-center rounded-12p"
+                      />
+                    </div>
+                  </SwiperSlide>
+                ))}
+              </Swiper>
+            </div>
+          </div>
         </div>
         <div className=" bg-white px-23p py-35p flex flex-col gap-36p ">
           <div>
@@ -541,7 +636,6 @@ export default function Rep() {
         </div>
       </section>
       {/*  */}
-
       <div
         className={`fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-gray-1 transition-transform duration-300 ${
           show ? "translate-y-0" : "translate-y-full"
@@ -567,7 +661,6 @@ export default function Rep() {
           </div>
         </div>
       </div>
-
       {/*  */}
       <div className="sticky top-0 p-15p z-999 bg-white ">
         <ul className="flex items-center gap-80p ">
