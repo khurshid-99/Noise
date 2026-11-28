@@ -314,7 +314,7 @@ const Nav = () => {
   // console.log(megaMenuActiveData);
 
   return (
-    <nav className="relative w-full px-120p flex items-center justify-between ">
+    <nav className="relative w-full px-120p flex items-center justify-between bg-black ">
       <div>
         <Image
           src={LogoWhite}
