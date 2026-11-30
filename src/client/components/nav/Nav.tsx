@@ -306,6 +306,7 @@ const Nav = () => {
     setMegaMenuActiveData(megaMenuData[menu]);
     setIsActiveMegamenu(menu);
   };
+
   const HandleMegaMenuLeave = () => {
     setIsActiveMegamenu(null);
     setMegaMenuActiveData(null);
@@ -338,6 +339,7 @@ const Nav = () => {
         </li>
         <li
           onMouseEnter={() => HandleMegaMenu("smart-watches")}
+          onClick={() => HandleMegaMenuLeave()}
           className={`py-19p px-26p text-14 ${isActiveMegamenu ? "text-gray-6" : "text-white"} hover:text-gray-6 font-Inter duration-300  `}
         >
           <button
@@ -349,6 +351,7 @@ const Nav = () => {
         </li>
         <li
           onMouseEnter={() => HandleMegaMenu("earbuds")}
+          onClick={() => HandleMegaMenuLeave()}
           className="py-19p px-26p text-14 text-white hover:text-gray-6 font-Inter duration-300 "
         >
           <button
@@ -360,6 +363,7 @@ const Nav = () => {
         </li>
         <li
           onMouseEnter={() => HandleMegaMenu("home-audio")}
+          onClick={() => HandleMegaMenuLeave()}
           className="py-19p px-26p text-14 text-white hover:text-gray-6 font-Inter duration-300 "
         >
           <button
@@ -371,6 +375,7 @@ const Nav = () => {
         </li>
         <li
           onMouseEnter={() => HandleMegaMenu("power-series")}
+          onClick={() => HandleMegaMenuLeave()}
           className="py-19p px-26p text-14 text-white hover:text-gray-6 font-Inter duration-300 "
         >
           <button
@@ -383,7 +388,7 @@ const Nav = () => {
       </ul>
       {/*  */}
 
-      <ul className="flex items-center gap-12p ">
+      <ul className="flex items-center gap-12p text-white ">
         <li>
           <Link href={""}>
             <SearchIcon />
@@ -411,7 +416,7 @@ const Nav = () => {
       <div
         onMouseLeave={() => HandleMegaMenuLeave()}
         className={`
-        absolute top-55p left-0 w-full bg-white grid grid-cols-2 gap-y-20p gap-x-10p pt-50p px-120p pb-20p
+        absolute top-55p left-0 w-full bg-white grid grid-cols-2 gap-y-20p gap-x-10p pt-50p px-120p pb-20p z-999
         transition-all duration-400 ease-in-out
         ${
           isActiveMegamenu

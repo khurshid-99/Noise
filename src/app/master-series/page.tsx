@@ -1,5 +1,6 @@
 "use client";
 
+import { useScaleIn } from "@/client/hooks/useScaleIn";
 import { useStackedScrollNav } from "@/client/hooks/useStackedScrollNav";
 import {
   MasterSeriesBanner1,
@@ -20,6 +21,8 @@ const series = [
 
 export default function MasterSeries() {
   const mainRef = useRef<HTMLDivElement>(null);
+  const headerRef = useScaleIn<HTMLDivElement>({ from: 0.5 });
+
   const { activeIndex, scrollToIndex } = useStackedScrollNav(mainRef, {
     // markers: true,
   });
@@ -27,7 +30,7 @@ export default function MasterSeries() {
   return (
     <main className="w-full  ">
       {/* Hero Banner */}
-      <header className="w-full aspect-1920/1400">
+      <header ref={headerRef} className="w-full aspect-1920/1400">
         <Image
           src={MasterSeriesBanner1}
           alt="Master Series"

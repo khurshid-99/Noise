@@ -26,7 +26,7 @@ const Footer = () => {
               name=""
               id=""
               placeholder="your@email.com"
-              className="w-full text-14 outline-none  "
+              className="w-full text-14 outline-none text-white  "
             />
             <button className="bg-white w-35p aspect-square rounded-50p text-black flex items-center justify-center ">
               <ArrowRight className="w-16p aspect-square " />
@@ -290,17 +290,17 @@ const Footer = () => {
           Copyright © 2025, Noise. All Rights Reserved.
         </p>
         <ul className="flex items-center gap-12p ">
-          <li className="w-38p aspect-square rounded-50p border border-white flex items-center justify-center ">
+          <li className="w-38p aspect-square rounded-50p border border-white flex items-center justify-center text-white ">
             <Link href={""}>
               <InstaIcon />
             </Link>
           </li>
-          <li className="w-38p aspect-square rounded-50p border border-white flex items-center justify-center ">
+          <li className="w-38p aspect-square rounded-50p border border-white flex items-center justify-center text-white  ">
             <Link href={""}>
               <FacebookIcon />
             </Link>
           </li>
-          <li className="w-38p aspect-square rounded-50p border border-white flex items-center justify-center ">
+          <li className="w-38p aspect-square rounded-50p border border-white flex items-center justify-center text-white  ">
             <Link href={""}>
               <YoutubeIcon />
             </Link>

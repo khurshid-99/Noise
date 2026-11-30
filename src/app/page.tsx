@@ -2,14 +2,17 @@
 
 import ProductCard from "@/client/components/productCard/ProductCard";
 import RecentProductCard from "@/client/components/recentProductCard/RecentProductCard";
+import { useScaleIn } from "@/client/hooks/useScaleIn";
 import { CategoryCardImg1, HomeBanner1, NoiseX } from "@/Images";
 import Image from "next/image";
 import Link from "next/link";
 
 export default function Home() {
+  const headerRef = useScaleIn<HTMLDivElement>({ from: 0.5 });
+
   return (
     <main className="w-full bg-white ">
-      <header className="w-full px-52p pt-55p ">
+      <header ref={headerRef} className="w-full px-52p pt-55p ">
         <Image
           src={HomeBanner1}
           alt=""

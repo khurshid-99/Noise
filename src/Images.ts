@@ -37,7 +37,68 @@ import RepDisProImg3 from "@/assets/rep/rep_display_product_img3.jpg";
 import RepDisProImg4 from "@/assets/rep/rep_display_product_img4.jpg";
 import RepDisProImg5 from "@/assets/rep/rep_display_product_img5.jpg";
 
+import SmartWatchBanner1 from "@/assets/smart_watch/smart_watch_banner1.jpg";
+import SmartWatchBanner2 from "@/assets/smart_watch/smart_watch_banner2.jpg";
+import SmartWatchBanner3 from "@/assets/smart_watch/smart_watch_banner3.jpg";
+import SmartWatchBanner4 from "@/assets/smart_watch/smart_watch_banner4.jpg";
+import SmartWatchBanner5 from "@/assets/smart_watch/smart_watch_banner5.jpg";
+import SmartWatchBanner6 from "@/assets/smart_watch/smart_watch_banner6.jpg";
+import SmartWatchBanner7 from "@/assets/smart_watch/smart_watch_banner7.jpg";
+import SmartWatchBanner8 from "@/assets/smart_watch/smart_watch_banner8.png";
+
+import PerAudioBanner1 from "@/assets/personal_audio/personal_audio_bunnar1.jpg";
+import PerAudioBanner2 from "@/assets/personal_audio/personal_audio_bunnar2.jpg";
+import PerAudioBanner3 from "@/assets/personal_audio/personal_audio_bunnar3.jpg";
+import PerAudioBanner4 from "@/assets/personal_audio/personal_audio_bunnar4.jpg";
+import PerAudioBanner5 from "@/assets/personal_audio/personal_audio_bunnar5.jpg";
+import PerAudioBanner6 from "@/assets/personal_audio/personal_audio_bunnar6.jpg";
+import PerAudioBanner7 from "@/assets/personal_audio/personal_audio_bunnar7.jpg";
+import PerAudioBanner8 from "@/assets/personal_audio/personal_audio_bunnar8.png";
+
+import HomeAudioBanner1 from "@/assets/home_audio/Home_audio_banner1.jpg";
+import HomeAudioBanner2 from "@/assets/home_audio/Home_audio_banner2.jpg";
+import HomeAudioBanner3 from "@/assets/home_audio/Home_audio_banner3.jpg";
+import HomeAudioBanner4 from "@/assets/home_audio/Home_audio_banner4.jpg";
+import HomeAudioBanner5 from "@/assets/home_audio/Home_audio_banner5.jpg";
+
+import PowerSeriesBanner1 from "@/assets/power_series/power_series_banner1.jpg";
+import PowerSeriesBanner2 from "@/assets/power_series/power_series_banner2.jpg";
+import PowerSeriesBanner3 from "@/assets/power_series/power_series_banner3.jpg";
+import PowerSeriesBanner4 from "@/assets/power_series/power_series_banner4.jpg";
+import PowerSeriesBanner5 from "@/assets/power_series/power_series_banner5.jpg";
+import PowerSeriesBanner6 from "@/assets/power_series/power_series_banner6.png";
+
+import NoiseLoader from "@/assets/Noise-Loader-2.gif";
+
 export {
+  NoiseLoader,
+  PowerSeriesBanner1,
+  PowerSeriesBanner2,
+  PowerSeriesBanner3,
+  PowerSeriesBanner4,
+  PowerSeriesBanner5,
+  PowerSeriesBanner6,
+  HomeAudioBanner1,
+  HomeAudioBanner2,
+  HomeAudioBanner3,
+  HomeAudioBanner4,
+  HomeAudioBanner5,
+  PerAudioBanner1,
+  PerAudioBanner2,
+  PerAudioBanner3,
+  PerAudioBanner4,
+  PerAudioBanner5,
+  PerAudioBanner6,
+  PerAudioBanner7,
+  PerAudioBanner8,
+  SmartWatchBanner1,
+  SmartWatchBanner2,
+  SmartWatchBanner3,
+  SmartWatchBanner4,
+  SmartWatchBanner5,
+  SmartWatchBanner6,
+  SmartWatchBanner7,
+  SmartWatchBanner8,
   RepDisProImg1,
   RepDisProImg2,
   RepDisProImg3,

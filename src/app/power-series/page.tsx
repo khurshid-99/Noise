@@ -1,25 +1,30 @@
 "use client";
 
+import { useScaleIn } from "@/client/hooks/useScaleIn";
 import { useStackedScrollNav } from "@/client/hooks/useStackedScrollNav";
 import {
-  MasterSeriesBanner1,
-  MasterSeriesBanner2,
-  MasterSeriesBanner3,
-  MasterSeriesBanner4,
-  MasterSeriesBanner5,
+  PowerSeriesBanner1,
+  PowerSeriesBanner2,
+  PowerSeriesBanner3,
+  PowerSeriesBanner4,
+  PowerSeriesBanner5,
+  PowerSeriesBanner6,
 } from "@/Images";
 import Image from "next/image";
 import { useRef } from "react";
 
 const series = [
-  { name: "Master Buds Open", banner: MasterSeriesBanner2 },
-  { name: "Master Buds Max", banner: MasterSeriesBanner3 },
-  { name: "Master Buds 2", banner: MasterSeriesBanner4 },
-  { name: "Master Buds", banner: MasterSeriesBanner5 },
+  { name: "Powerbanks", banner: PowerSeriesBanner2 },
+  { name: "Chargers", banner: PowerSeriesBanner3 },
+  { name: "Tag", banner: PowerSeriesBanner4 },
+  { name: "Cable", banner: PowerSeriesBanner5 },
+  { name: "All", banner: PowerSeriesBanner6 },
 ];
 
 export default function PowerSeries() {
   const mainRef = useRef<HTMLDivElement>(null);
+  const headerRef = useScaleIn<HTMLDivElement>({ from: 0.5 });
+
   const { activeIndex, scrollToIndex } = useStackedScrollNav(mainRef, {
     // markers: true,
   });
@@ -27,9 +32,9 @@ export default function PowerSeries() {
   return (
     <main className="w-full  ">
       {/* Hero Banner */}
-      <header className="w-full aspect-1920/1400">
+      <header ref={headerRef} className="w-full aspect-1920/1400">
         <Image
-          src={MasterSeriesBanner1}
+          src={PowerSeriesBanner1}
           alt="Master Series"
           priority
           className=" w-full h-full object-cover object-center"

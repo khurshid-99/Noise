@@ -1,5 +1,6 @@
 "use client";
 
+import { useScaleIn } from "@/client/hooks/useScaleIn";
 import { useStackedScrollNav } from "@/client/hooks/useStackedScrollNav";
 import {
   MasterSeriesBanner1,
@@ -7,19 +8,32 @@ import {
   MasterSeriesBanner3,
   MasterSeriesBanner4,
   MasterSeriesBanner5,
+  PerAudioBanner1,
+  PerAudioBanner2,
+  PerAudioBanner3,
+  PerAudioBanner4,
+  PerAudioBanner5,
+  PerAudioBanner6,
+  PerAudioBanner7,
+  PerAudioBanner8,
 } from "@/Images";
 import Image from "next/image";
 import { useRef } from "react";
 
 const series = [
-  { name: "Master Buds Open", banner: MasterSeriesBanner2 },
-  { name: "Master Buds Max", banner: MasterSeriesBanner3 },
-  { name: "Master Buds 2", banner: MasterSeriesBanner4 },
-  { name: "Master Buds", banner: MasterSeriesBanner5 },
+  { name: "Gaming", banner: PerAudioBanner2 },
+  { name: "Headphones", banner: PerAudioBanner3 },
+  { name: "Wireless Earbuds", banner: PerAudioBanner4 },
+  { name: "OWS", banner: PerAudioBanner5 },
+  { name: "Neckbands", banner: PerAudioBanner6 },
+  { name: "Wired Earphones", banner: PerAudioBanner7 },
+  { name: "All", banner: PerAudioBanner8 },
 ];
 
 export default function Earbuds() {
   const mainRef = useRef<HTMLDivElement>(null);
+  const headerRef = useScaleIn<HTMLDivElement>({ from: 0.5 });
+
   const { activeIndex, scrollToIndex } = useStackedScrollNav(mainRef, {
     // markers: true,
   });
@@ -27,9 +41,9 @@ export default function Earbuds() {
   return (
     <main className="w-full  ">
       {/* Hero Banner */}
-      <header className="w-full aspect-1920/1400">
+      <header ref={headerRef} className="w-full aspect-1920/1400">
         <Image
-          src={MasterSeriesBanner1}
+          src={PerAudioBanner1}
           alt="Master Series"
           priority
           className=" w-full h-full object-cover object-center"

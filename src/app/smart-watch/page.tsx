@@ -1,5 +1,6 @@
 "use client";
 
+import { useScaleIn } from "@/client/hooks/useScaleIn";
 import { useStackedScrollNav } from "@/client/hooks/useStackedScrollNav";
 import {
   MasterSeriesBanner1,
@@ -7,19 +8,32 @@ import {
   MasterSeriesBanner3,
   MasterSeriesBanner4,
   MasterSeriesBanner5,
+  SmartWatchBanner1,
+  SmartWatchBanner2,
+  SmartWatchBanner3,
+  SmartWatchBanner4,
+  SmartWatchBanner5,
+  SmartWatchBanner6,
+  SmartWatchBanner7,
+  SmartWatchBanner8,
 } from "@/Images";
 import Image from "next/image";
 import { useRef } from "react";
 
 const series = [
-  { name: "Master Buds Open", banner: MasterSeriesBanner2 },
-  { name: "Master Buds Max", banner: MasterSeriesBanner3 },
-  { name: "Master Buds 2", banner: MasterSeriesBanner4 },
-  { name: "Master Buds", banner: MasterSeriesBanner5 },
+  { name: "Pro Series", banner: SmartWatchBanner2 },
+  { name: "Diva Series", banner: SmartWatchBanner3 },
+  { name: "Endeavour Series", banner: SmartWatchBanner4 },
+  { name: "Halo Series", banner: SmartWatchBanner5 },
+  { name: "Twist Series ", banner: SmartWatchBanner6 },
+  { name: "Junior series", banner: SmartWatchBanner7 },
+  { name: "All", banner: SmartWatchBanner8 },
 ];
 
 export default function SmartWatch() {
   const mainRef = useRef<HTMLDivElement>(null);
+    const headerRef = useScaleIn<HTMLDivElement>({ from: 0.5 });
+  
   const { activeIndex, scrollToIndex } = useStackedScrollNav(mainRef, {
     // markers: true,
   });
@@ -27,9 +41,9 @@ export default function SmartWatch() {
   return (
     <main className="w-full  ">
       {/* Hero Banner */}
-      <header className="w-full aspect-1920/1400">
+      <header ref={headerRef} className="w-full aspect-1920/1400">
         <Image
-          src={MasterSeriesBanner1}
+          src={SmartWatchBanner1}
           alt="Master Series"
           priority
           className=" w-full h-full object-cover object-center"

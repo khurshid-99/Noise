@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Nav from "@/client/components/nav/Nav";
 import Footer from "@/client/components/footer/Footer";
+import ScrollToTopOnReload from "@/client/gsap/ScrollToTopOnReload";
 
 export const metadata: Metadata = {
   title: "Noise",
@@ -11,8 +12,16 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={` h-full antialiased`}>
+      {/* <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `history.scrollRestoration = "manual"; window.scrollTo(0, 0);`,
+          }}
+        />
+      </head> */}
       <body cz-shortcut-listen="true" className="min-h-full flex flex-col">
         <Nav />
+        <ScrollToTopOnReload />
         {children}
         <Footer />
       </body>
