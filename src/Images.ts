@@ -1,4 +1,3 @@
-import HomeBanner1 from "@/assets/home/Halo2_LE_Banner_Desktop_WhiteBuds_result.jpg";
 import CategoryCardImg1 from "@/assets/home/category_card_img1.jpg";
 import ProductCardImage1 from "@/assets/home/product_img_1.png";
 
@@ -68,9 +67,22 @@ import PowerSeriesBanner4 from "@/assets/power_series/power_series_banner4.jpg";
 import PowerSeriesBanner5 from "@/assets/power_series/power_series_banner5.jpg";
 import PowerSeriesBanner6 from "@/assets/power_series/power_series_banner6.png";
 
+import HomeBanner1 from "@/assets/home/home_banner1.jpg";
+import HomeBanner2 from "@/assets/home/home_banner2.png";
+import HomeBanner3 from "@/assets/home/home_banner3.jpg";
+import HomeBanner4 from "@/assets/home/home_banner4.png";
+import HomeBanner5 from "@/assets/home/home_banner5.jpg";
+import HomeBanner6 from "@/assets/home/home_banner6.jpg";
+
 import NoiseLoader from "@/assets/Noise-Loader-2.gif";
 
 export {
+  HomeBanner1,
+  HomeBanner2,
+  HomeBanner3,
+  HomeBanner4,
+  HomeBanner5,
+  HomeBanner6,
   NoiseLoader,
   PowerSeriesBanner1,
   PowerSeriesBanner2,
@@ -128,5 +140,4 @@ export {
   OfferLogo,
   ProductCardImage1,
   CategoryCardImg1,
-  HomeBanner1,
 };
