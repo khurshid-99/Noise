@@ -25,12 +25,15 @@ import "swiper/css/pagination";
 
 // import required modules
 import { Autoplay, EffectFade, Navigation, Pagination } from "swiper/modules";
+import Nav from "@/client/components/nav/Nav";
 
 export default function Home() {
   const headerRef = useScaleIn<HTMLDivElement>({ from: 0.5 });
 
   return (
-    <main className="w-full bg-white ">
+    <main className="w-full bg-white relative ">
+      <Nav style="absolute z-9999 " />
+      {/*  */}
       <header ref={headerRef} className="w-full ">
         <Swiper
           spaceBetween={20}
@@ -54,7 +57,7 @@ export default function Home() {
                 src={HomeBanner1}
                 alt=""
                 loading="eager"
-                className="rounded-t-20p w-full aspect-1790/880 "
+                className="rounded-t-20p w-full aspect-1790/800 "
               />
             </div>
           </SwiperSlide>
@@ -64,7 +67,7 @@ export default function Home() {
                 src={HomeBanner2}
                 alt=""
                 loading="eager"
-                className="rounded-t-20p w-full aspect-1790/880 "
+                className="rounded-t-20p w-full  aspect-1790/800  "
               />
             </div>
           </SwiperSlide>
@@ -74,7 +77,7 @@ export default function Home() {
                 src={HomeBanner3}
                 alt=""
                 loading="eager"
-                className="rounded-t-20p w-full aspect-1790/880 "
+                className="rounded-t-20p w-full  aspect-1790/800  "
               />
             </div>
           </SwiperSlide>
@@ -84,7 +87,7 @@ export default function Home() {
                 src={HomeBanner4}
                 alt=""
                 loading="eager"
-                className="rounded-t-20p w-full aspect-1790/880 "
+                className="rounded-t-20p w-full  aspect-1790/800  "
               />
             </div>
           </SwiperSlide>
@@ -94,7 +97,7 @@ export default function Home() {
                 src={HomeBanner5}
                 alt=""
                 loading="eager"
-                className="rounded-t-20p w-full aspect-1790/880 "
+                className="rounded-t-20p w-full  aspect-1790/800  "
               />
             </div>
           </SwiperSlide>
@@ -104,7 +107,7 @@ export default function Home() {
                 src={HomeBanner6}
                 alt=""
                 loading="eager"
-                className="rounded-t-20p w-full aspect-1790/880 "
+                className="rounded-t-20p w-full  aspect-1790/800  "
               />
             </div>
           </SwiperSlide>

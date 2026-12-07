@@ -11,7 +11,7 @@ import {
   Sparkling,
   Star,
   WarrantyIcon,
-} from "@/client/components/Icons";
+} from "@/client/libs/Icons";
 import MediaCart from "@/client/components/mediaCart/MediaCart";
 import RipSuggestionCart from "@/client/components/ripSuggestionCart/RipSuggestionCart";
 import { useAccordion } from "@/client/hooks/useAccordion";

@@ -1,7 +1,7 @@
 import { LogoWhite } from "@/Images";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, FacebookIcon, InstaIcon, YoutubeIcon } from "../Icons";
+import { ArrowRight, FacebookIcon, InstaIcon, YoutubeIcon } from "../../libs/Icons";
 import AccordionItem from "../AccordionItem";
 
 const Footer = () => {

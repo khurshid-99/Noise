@@ -8,7 +8,7 @@ type Props = {
 };
 
 export function Collapse({ isOpen, children, className = "" }: Props) {
-  console.log(isOpen);
+  // console.log(isOpen);
   return (
     <div
       className={`grid transition-all duration-300 ease-in-out ${

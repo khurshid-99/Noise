@@ -1,7 +1,7 @@
 import { GigtIcon, OfferLogo, ProductCardImage1 } from "@/Images";
 import Image from "next/image";
 import React from "react";
-import { LoveIcon, ShadowIcon, Star } from "../Icons";
+import { LoveIcon, ShadowIcon, Star } from "../../libs/Icons";
 
 const RecentProductCard = () => {
   return (

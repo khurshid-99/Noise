@@ -12,15 +12,9 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={` h-full antialiased`}>
-      {/* <head>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `history.scrollRestoration = "manual"; window.scrollTo(0, 0);`,
-          }}
-        />
-      </head> */}
+     
       <body cz-shortcut-listen="true" className="min-h-full flex flex-col">
-        <Nav />
+        {/* <Nav /> */}
         <ScrollToTopOnReload />
         {children}
         <Footer />

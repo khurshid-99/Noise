@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { LoveIcon, ShadowIcon, Star } from "../Icons";
+import { LoveIcon, ShadowIcon, Star } from "../../libs/Icons";
 import { GigtIcon, OfferLogo, ProductCardImage1 } from "@/Images";
 
 const ProductCard = () => {

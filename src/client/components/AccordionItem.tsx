@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, ReactNode } from "react";
-import { DownArrow } from "./Icons";
+import { DownArrow } from "../libs/Icons";
 
 interface AccordionItemProps {
   title: string;

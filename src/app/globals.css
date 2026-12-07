@@ -1,3 +1,4 @@
+
 @import "tailwindcss";
 
 * {
@@ -45,6 +46,7 @@
   --text-20: 2rem; /* 20px */
   --text-18: 1.8rem; /* 18px */
   --text-16: 1.6rem; /* 16px */
+  --text-15: 1.5rem; /* 15px */
   --text-14: 1.4rem; /* 14px */
   --text-14-5: 1.45rem; /* 14.5px */
   --text-13: 1.3rem; /* 13px */
@@ -66,6 +68,8 @@
   --color-green: #107629;
   --color-green-2: #50ae81;
   --color-green-3: #e8ffeb;
+  --color-green-4: #16a34a;
+  --color-green-5: #15b79e;
 
   --color-gray-1: #a7a7a7;
   --color-gray-2: #757575;
@@ -82,6 +86,13 @@
   --color-gray-13: #d1d1d173;
   --color-gray-14: #ebebeb;
   --color-gray-15: #979797;
+  --color-gray-16: #f2f4f7;
+  --color-gray-17: #e0e0e0;
+  --color-gray-18: #808080;
+  --color-gray-19: #e5e7eb;
+  --color-gray-20: #d2d6db;
+  --color-gray-21: #f3f4f6;
+  --color-gray-22: #9f9f9f;
 
   --color-dark-1: #171717;
   --color-dark-2: #353535;
@@ -95,6 +106,9 @@
   --color-dark-10: #17171799;
   --color-dark-11: #121212;
   --color-dark-12: #333333;
+  --color-dark-13: #292929;
+  --color-dark-14: #00192f;
+  --color-dark-15: #010101;
 
   --color-light-gray: #f2f2f2;
 
@@ -130,6 +144,7 @@
   --spacing-820p: 82rem; /* 820px */
   --spacing-650p: 65rem; /* 650px */
   --spacing-530p: 53rem; /* 530px */
+  --spacing-400p: 40rem; /* 400px */
   --spacing-365p: 36.5rem; /* 365px */
   --spacing-360p: 36rem; /* 360px */
   --spacing-352p: 35.2rem; /* 352px */
@@ -137,6 +152,7 @@
   --spacing-280p: 28rem; /* 280px */
   --spacing-262p: 26.2rem; /* 262px */
   --spacing-260p: 26rem; /* 260px */
+  --spacing-210p: 21rem; /* 210px */
   --spacing-180p: 18rem; /* 180px */
   --spacing-162p: 16.2rem; /* 162px */
   --spacing-150p: 15rem; /* 150px */
@@ -144,10 +160,13 @@
   --spacing-130p: 13rem; /* 130px */
   --spacing-120p: 12rem; /* 120px */
   --spacing-115p: 11.5rem; /* 115px */
+  --spacing-110p: 11rem; /* 110px */
   --spacing-107p: 10.7rem; /* 107px */
   --spacing-100p: 10rem; /* 100px */
   --spacing-96p: 9.6rem; /* 96px */
+  --spacing-95p: 9.5rem; /* 95px */
   --spacing-90p: 9rem; /* 90px */
+  --spacing-86p: 8.6rem; /* 86px */
   --spacing-80p: 8rem; /* 80px */
   --spacing-75p: 7.5rem; /* 75px */
   --spacing-67p: 6.7rem; /* 67px */

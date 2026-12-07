@@ -76,7 +76,17 @@ import HomeBanner6 from "@/assets/home/home_banner6.jpg";
 
 import NoiseLoader from "@/assets/Noise-Loader-2.gif";
 
+import CartImg1 from "@/assets/cart/cart_img1.png";
+import CartImg2 from "@/assets/cart/cart_img2.png";
+import Secrutiy from "@/assets/cart/secruity.png";
+
+import GiftImg from "@/assets/cart/gift_img.jpg";
+
 export {
+  GiftImg,
+  CartImg1,
+  CartImg2,
+  Secrutiy,
   HomeBanner1,
   HomeBanner2,
   HomeBanner3,

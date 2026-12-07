@@ -1,7 +1,7 @@
 "use client";
 
 import Image, { StaticImageData } from "next/image";
-import { PlayIcon } from "../Icons";
+import { PlayIcon } from "../../libs/Icons";
 import { useEffect, useRef } from "react";
 
 interface ICartProps {

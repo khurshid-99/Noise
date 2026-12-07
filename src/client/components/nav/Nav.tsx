@@ -9,9 +9,10 @@ import {
   DownArrow,
   LoveIcon,
   SearchIcon,
-} from "../Icons";
-import { useState } from "react";
+} from "../../libs/Icons";
+import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import Cart from "../cart/Cart";
 
 const megaMenuData = {
   "smart-watches": {
@@ -287,12 +288,16 @@ const megaMenuData = {
   },
 };
 
-const Nav = () => {
-  const [isActiveMegamenu, setIsActiveMegamenu] = useState<string | null>(null);
+interface NavProps {
+  style?: string;
+}
 
+const Nav = ({ style }: NavProps) => {
+  const [isActiveMegamenu, setIsActiveMegamenu] = useState<string | null>(null);
   const [megaMenuActiveData, setMegaMenuActiveData] = useState<
     (typeof megaMenuData)[keyof typeof megaMenuData] | null
   >(null);
+  const [isCart, setIsCart] = useState(false);
 
   const router = useRouter();
 
@@ -312,10 +317,16 @@ const Nav = () => {
     setMegaMenuActiveData(null);
   };
 
-  // console.log(megaMenuActiveData);
+  useEffect(() => {
+    if (isCart) {
+      document.body.style.overflow = "hidden";
+    }
+  }, [isCart]);
 
   return (
-    <nav className="relative w-full px-120p flex items-center justify-between bg-black ">
+    <nav
+      className={`w-full  px-120p flex items-center justify-between ${style} `}
+    >
       <div>
         <Image
           src={LogoWhite}
@@ -405,11 +416,13 @@ const Nav = () => {
           </Link>
         </li>
         <li>
-          <Link href={""}>
+          <button onClick={() => setIsCart(!isCart)}>
             <CartIcon />
-          </Link>
+          </button>
         </li>
       </ul>
+
+      <>{isCart && <Cart isCart={isCart} setIsCart={setIsCart} />}</>
 
       {/*  */}
       {/* Mega menu */}
