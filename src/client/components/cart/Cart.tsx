@@ -16,8 +16,7 @@ import { useState } from "react";
 import AddToCart from "../addToCart/AddToCart";
 
 interface ICartProps {
-  isCart: boolean;
-  setIsCart: React.Dispatch<React.SetStateAction<boolean>>;
+  onClose: () => void;
 }
 
 const variants = [
@@ -28,13 +27,13 @@ const variants = [
   "Iconic Rose Gold",
 ];
 
-const Cart = ({ isCart, setIsCart }: ICartProps) => {
+const Cart = ({ onClose }: ICartProps) => {
   const [variant, setVariant] = useState(variants[0]);
   const [isActiveCoupone, setIsActiveCoupone] = useState(true);
 
   return (
     <div className="absolute top-0 right-0 w-full h-screen bg-black-2 flex items-center justify-between ">
-      <div className="w-full h-full "></div>
+      <div onClick={onClose} className="w-full h-full  "></div>
       <div className="min-w-400p max-w-400p h-full bg-gray-16 rounded-tl-16p rounded-bl-16p  ">
         {/*  */}
         <div className="p-16p bg-gray-16  flex items-center justify-between rounded-tl-12p ">
@@ -42,7 +41,9 @@ const Cart = ({ isCart, setIsCart }: ICartProps) => {
             <span>Your Cart (2 items)</span>
           </p>
           <button
-            onClick={() => setIsCart(!isCart)}
+            type="button"
+            onClick={onClose}
+            aria-label="Close cart"
             className="cursor-pointer "
           >
             <CloseIcon />

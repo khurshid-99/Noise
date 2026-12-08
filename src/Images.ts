@@ -82,7 +82,10 @@ import Secrutiy from "@/assets/cart/secruity.png";
 
 import GiftImg from "@/assets/cart/gift_img.jpg";
 
+import CollectionImg1 from '@/assets/collection/collection_img1.png'
+
 export {
+  CollectionImg1,
   GiftImg,
   CartImg1,
   CartImg2,

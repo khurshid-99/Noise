@@ -10,9 +10,10 @@ import {
   LoveIcon,
   SearchIcon,
 } from "../../libs/Icons";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import Cart from "../cart/Cart";
+import Toggle, { ToggleRef } from "@/client/gsap/Toggle";
 
 const megaMenuData = {
   "smart-watches": {
@@ -298,6 +299,7 @@ const Nav = ({ style }: NavProps) => {
     (typeof megaMenuData)[keyof typeof megaMenuData] | null
   >(null);
   const [isCart, setIsCart] = useState(false);
+  const toggleRef = useRef<ToggleRef>(null);
 
   const router = useRouter();
 
@@ -320,12 +322,14 @@ const Nav = ({ style }: NavProps) => {
   useEffect(() => {
     if (isCart) {
       document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "scroll";
     }
   }, [isCart]);
 
   return (
     <nav
-      className={`w-full  px-120p flex items-center justify-between ${style} `}
+      className={`w-full  px-120p flex items-center justify-between z-9999 ${style} `}
     >
       <div>
         <Image
@@ -416,13 +420,15 @@ const Nav = ({ style }: NavProps) => {
           </Link>
         </li>
         <li>
-          <button onClick={() => setIsCart(!isCart)}>
+          <button onClick={() => setIsCart(true)}>
             <CartIcon />
           </button>
         </li>
       </ul>
 
-      <>{isCart && <Cart isCart={isCart} setIsCart={setIsCart} />}</>
+      <Toggle ref={toggleRef} isActive={isCart} setIsActive={setIsCart}>
+        <Cart onClose={() => toggleRef.current?.close()} />
+      </Toggle>
 
       {/*  */}
       {/* Mega menu */}

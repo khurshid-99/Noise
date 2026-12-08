@@ -121,7 +121,7 @@ export default function Home() {
           Explore by Categor
         </h2>
         <div className=" w-[306px] aspect-306/377  rounded-16p overflow-hidden bg-[green]">
-          <Link href={""} className="">
+          <Link href={"/collection"} className="">
             <Image
               src={CategoryCardImg1}
               alt=""
