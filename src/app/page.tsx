@@ -26,6 +26,7 @@ import "swiper/css/pagination";
 // import required modules
 import { Autoplay, EffectFade, Navigation, Pagination } from "swiper/modules";
 import Nav from "@/client/components/nav/Nav";
+import CategoryCart from "@/client/components/categoryCart/CategoryCart";
 
 export default function Home() {
   const headerRef = useScaleIn<HTMLDivElement>({ from: 0.5 });
@@ -120,27 +121,57 @@ export default function Home() {
         <h2 className="text-30 text-black font-Inter font-bold ">
           Explore by Categor
         </h2>
-        <div className=" w-[306px] aspect-306/377  rounded-16p overflow-hidden bg-[green]">
-          <Link href={"/collection"} className="">
-            <Image
-              src={CategoryCardImg1}
-              alt=""
-              className="w-full aspect-auto object-center object-cover "
-            />
-          </Link>
+        <div className="select-none ">
+          <Swiper spaceBetween={20} slidesPerView={"auto"} className="mySwiper">
+            <SwiperSlide className="w-fit! ">
+              <CategoryCart />
+            </SwiperSlide>
+            <SwiperSlide className="w-fit! ">
+              <CategoryCart />
+            </SwiperSlide>
+            <SwiperSlide className="w-fit! ">
+              <CategoryCart />
+            </SwiperSlide>
+            <SwiperSlide className="w-fit! ">
+              <CategoryCart />
+            </SwiperSlide>
+            <SwiperSlide className="w-fit! ">
+              <CategoryCart />
+            </SwiperSlide>
+          </Swiper>
         </div>
       </section>
 
       {/* Top Picks For You */}
 
-      <section className="max-w-1790p mx-auto px-120p py-20p flex flex-col gap-30p ">
+      <section className="max-w-1790p mx-auto px-120p py-20p flex flex-col gap-30p bg-[red] ">
         <h2 className="text-30 text-black font-Inter font-bold ">
           Top Picks For You
         </h2>
-        <div className="flex gap-10p ">
-          <ProductCard />
-          <ProductCard />
-          <ProductCard />
+        <div className=" pb-10p ">
+          <Swiper spaceBetween={10} slidesPerView={"auto"}  className="mySwiper ">
+            <SwiperSlide className="w-fit! ">
+              <ProductCard />
+            </SwiperSlide>
+            <SwiperSlide className="w-fit! ">
+              <ProductCard />
+            </SwiperSlide>
+            <SwiperSlide className="w-fit! ">
+              <ProductCard />
+            </SwiperSlide>
+            <SwiperSlide className="w-fit! ">
+              <ProductCard />
+            </SwiperSlide>
+            <SwiperSlide className="w-fit! ">
+              <ProductCard />
+            </SwiperSlide>
+            <SwiperSlide className="w-fit! ">
+              <ProductCard />
+            </SwiperSlide>
+            <SwiperSlide className="w-fit! ">
+              <ProductCard />
+            </SwiperSlide>
+          </Swiper>
         </div>
       </section>
 
